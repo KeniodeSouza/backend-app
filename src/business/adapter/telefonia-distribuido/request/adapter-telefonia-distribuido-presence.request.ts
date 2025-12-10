@@ -1,0 +1,1 @@
+export type AdapterTelefoniaDistribuidoPresenceRequest = {origemMatricula?: string, origemRamal?: string, actionId: string}

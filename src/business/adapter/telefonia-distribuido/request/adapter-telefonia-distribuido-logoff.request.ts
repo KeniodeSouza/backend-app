@@ -1,0 +1,1 @@
+export type AdapterTelefoniaDistribuidoLogoffRequest = {origemMatricula?: string, origemRamal?: string, actionId: string}

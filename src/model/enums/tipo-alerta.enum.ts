@@ -1,0 +1,5 @@
+export enum TipoAlertaEnum {
+  SISTEMA = 'SISTEMA',
+  BOAS_VINDAS = 'BOAS_VINDAS',
+  LOTE_RAMAL_FISICO = 'LOTE_RAMAL_FISICO'
+}

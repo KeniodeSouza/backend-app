@@ -1,0 +1,1 @@
+export type AdapterTelefoniaDistribuidoClickToCallRequest = {origemMatricula?: string, origemRamal?: string, destinoNumero: string, actionId: string}

@@ -1,0 +1,1 @@
+export type AdapterTelefoniaDistribuidoLoginRequest = {origemMatricula?: string, origemRamal?: string, origemPin: string, actionId: string}
